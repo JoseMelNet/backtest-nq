@@ -1,0 +1,44 @@
+# ── Entorno virtual ──────────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── uv ───────────────────────────────────────────────────────────────────────
+uv.lock          # opcional: podés versionarlo si querés reproducibilidad exacta
+
+# ── Datos (el CSV pesa ~500MB, no va en git) ─────────────────────────────────
+data/*.csv
+data/*.parquet
+data/*.feather
+data/*.zip
+
+# ── Resultados y outputs ──────────────────────────────────────────────────────
+results/
+*.html
+*.png
+*.jpg
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── PyCharm ───────────────────────────────────────────────────────────────────
+.idea/
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ── Variables de entorno y secretos ──────────────────────────────────────────
+.env
+.env.*
+secrets.toml
+
+# ── Logs y temporales ────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
